@@ -63,3 +63,20 @@ This is an educational simulation using smoke to represent potential fire condit
 - Smart Home Automation
 - Sensor Monitoring
 - Automated Safety Systems
+- ## Smoke Detection and Device Control
+
+| Device | Normal (S < 0.10) | Warning (0.10 ≤ S < 0.15) | Emergency (S ≥ 0.15) |
+|--------|-------------------|--------------------------|-----------------------|
+| Fan | OFF | LOW | HIGH |
+| Garage Gate | CLOSED | CLOSED | OPEN |
+| Window | CLOSED | CLOSED | OPEN |
+| Siren | OFF | OFF | ON |
+| Sprinkler | OFF | OFF | ON |
+
+## Operating Modes
+
+- **Normal:** All active devices remain OFF, and the gate and window stay closed.
+- **Warning:** The fan runs at LOW speed.
+- **Emergency:** The fan runs at HIGH speed, the gate and window open, the siren activates, and the sprinkler turns ON.
+
+S represents the simulated smoke sensor level.
