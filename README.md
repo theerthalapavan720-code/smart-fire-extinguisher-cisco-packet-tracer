@@ -38,6 +38,7 @@ An IoT-based fire safety simulation developed using Cisco Packet Tracer. The sys
 - fire extinguisher.pkt — Cisco Packet Tracer project
 - simulation.png — Simulation screenshot
 - README.md — Project documentation
+- simulation.mp4 — Recorded demonstration
 
 ## Software Required
 
