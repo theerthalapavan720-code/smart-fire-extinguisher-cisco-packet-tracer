@@ -31,9 +31,6 @@ An IoT-based fire safety simulation developed using Cisco Packet Tracer. The sys
 4. The siren provides an alert.
 5. Device status can be monitored through the IoT interface.
 
-## Simulation Screenshot
-
-!Simulation .png
 
 
 ## Project Files
