@@ -33,7 +33,8 @@ An IoT-based fire safety simulation developed using Cisco Packet Tracer. The sys
 
 ## Simulation Screenshot
 
-![Smart Fire Extinguisher Simulation](simulation.png)
+!https://github.com/theerthalapavan720-code/smart-fire-extinguisher-cisco-packet-tracer/commit/f8cedb8e99076154341346f2bf04aeade8f22fdf
+
 
 ## Project Files
 
